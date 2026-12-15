@@ -1,6 +1,6 @@
 // Gemini API Key ကို ဒီနေရာမှာ ထည့်ပါ
 const API_KEY = "AQ.Ab8RN6JAkXFICfbkOqjXO47T5dV953RkxTSiXo-1ZBjerW3K4g";
-const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${API_KEY}`;
+const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
 
 const movieInput = document.getElementById("movieInput");
 const generateBtn = document.getElementById("generateBtn");
