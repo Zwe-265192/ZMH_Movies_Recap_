@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZMH Movie Recap Generator</title>
+    <title>ZMH Movie Recap Pro</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
@@ -11,18 +11,48 @@
 
     <div class="container">
         <header>
-            <h1>🎬 ZMH <span>Movie Recap</span></h1>
-            <p>Enter a movie name and get a viral recap script instantly!</p>
+            <h1>🎬 ZMH <span>Movie Recap Pro</span></h1>
+            <p>Generate viral movie recap scripts with scenes & voiceover!</p>
         </header>
 
-        <div class="input-group">
-            <input type="text" id="movieInput" placeholder="Enter Movie Name (e.g., Inception, John Wick)...">
+        <!-- Controls -->
+        <div class="controls">
+            <input type="text" id="movieInput" placeholder="Enter Movie Name (e.g., John Wick)...">
+            
+            <div class="select-group">
+                <select id="languageSelect">
+                    <option value="Burmese">🇲🇲 မြန်မာဘာသာ</option>
+                    <option value="English">🇬🇧 English</option>
+                </select>
+
+                <select id="styleSelect">
+                    <option value="Action">💥 Action</option>
+                    <option value="Thriller">😱 Thriller</option>
+                    <option value="Horror">👻 Horror</option>
+                    <option value="Comedy">😂 Comedy</option>
+                    <option value="Romance">❤️ Romance</option>
+                </select>
+            </div>
+
             <button id="generateBtn">Generate Script 🚀</button>
         </div>
 
-        <div class="result-box" id="resultBox">
-            <div class="loader" id="loader">Generating your script...</div>
+        <!-- Output -->
+        <div class="result-box">
+            <div class="loader" id="loader">Generating your script... ⏳</div>
             <div id="scriptOutput"></div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons" id="actionButtons" style="display:none;">
+            <button id="copyBtn" class="secondary-btn">📋 Copy Script</button>
+            <button id="downloadBtn" class="secondary-btn">⬇️ Download TXT</button>
+        </div>
+
+        <!-- History -->
+        <div class="history-section">
+            <h3>📜 History</h3>
+            <div id="historyList"></div>
         </div>
     </div>
 
