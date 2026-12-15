@@ -97,3 +97,18 @@ button:hover {
     font-size: 15px;
     color: #eee;
 }
+/* Mobile Responsive Fix */
+@media (max-width: 600px) {
+    .input-group {
+        flex-direction: column;
+    }
+    button {
+        width: 100%;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    .container {
+        padding: 20px;
+    }
+}
