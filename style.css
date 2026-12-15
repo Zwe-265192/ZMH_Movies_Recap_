@@ -63,6 +63,23 @@ input:focus, select:focus {
     border-color: #00d2d3;
 }
 
+/* Dropdown မြှားလေး ထင်ရှားအောင် */
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300d2d3' stroke-width='2'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: 35px;
+    cursor: pointer;
+}
+
+select option {
+    background-color: #121212;
+    color: #ffffff;
+}
+
 .select-group {
     display: flex;
     gap: 10px;
@@ -152,19 +169,19 @@ button:hover {
     border-color: #00d2d3;
     color: #fff;
 }
-select {
-    color: #fff;
-    background-color: #050505;
-    appearance: none;
-    -webkit-appearance: none;
-    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300d2d3' stroke-width='2'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
-    background-repeat: no-repeat;
-    background-position: right 12px center;
-    background-size: 16px;
-    padding-right: 35px;
-}
 
-select option {
-    background-color: #121212;
-    color: #ffffff;
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .input-group {
+        flex-direction: column;
+    }
+    button {
+        width: 100%;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    .container {
+        padding: 20px;
+    }
 }
