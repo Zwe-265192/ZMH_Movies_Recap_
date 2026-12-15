@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZMH Movie Recap Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🎬 ZMH <span>Movie Recap</span></h1>
+            <p>Enter a movie name and get a viral recap script instantly!</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="movieInput" placeholder="Enter Movie Name (e.g., Inception, John Wick)...">
+            <button id="generateBtn">Generate Script 🚀</button>
+        </div>
+
+        <div class="result-box" id="resultBox">
+            <div class="loader" id="loader">Generating your script...</div>
+            <div id="scriptOutput"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
